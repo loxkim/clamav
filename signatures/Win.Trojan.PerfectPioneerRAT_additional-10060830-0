@@ -1,0 +1,13 @@
+VIRUS NAME: Win.Trojan.PerfectPioneerRAT_additional-10060830-0
+TDB: Engine:90-255,Target:1
+LOGICAL EXPRESSION: 0&1
+ * SUBSIG ID 0
+ +-> OFFSET: ANY
+ +-> SIGMOD: NONE
+ +-> DECODED SUBSIGNATURE:
+C:/go agent{WILDCARD_ANY_STRING(LENGTH<=10)}/agent/main.go
+ * SUBSIG ID 1
+ +-> OFFSET: ANY
+ +-> SIGMOD: NONE
+ +-> DECODED SUBSIGNATURE:
+github.com/quic-go/quic-go/http3
